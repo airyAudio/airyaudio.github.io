@@ -356,6 +356,7 @@ h2 {
     gap: 18px;
     align-items: start;
 }
+.plans.plans-one { grid-template-columns: 1fr; max-width: 520px; margin-left: auto; margin-right: auto; }
 
 .plan h3 { font-size: 1.4em; margin: 0 0 4px; }
 .plan .plan-sub { color: var(--text-3); margin: 0 0 18px; font-size: 0.95em; }

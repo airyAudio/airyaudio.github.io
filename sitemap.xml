@@ -122,4 +122,18 @@
         <loc>https://airyaudio.com/guides/mouse-side-buttons-mac/</loc>
         <lastmod>2026-11-27</lastmod>
     </url>
+    <url>
+        <loc>https://airyaudio.com/more/texty/</loc>
+        <lastmod>2026-12-03</lastmod>
+        <image:image><image:loc>https://airyaudio.com/more/texty/images/og-image.jpg</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/more/texty/images/split-light.webp</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/more/texty/images/formulas-dark.webp</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/more/texty/images/preview-light.webp</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/more/texty/images/code-dark.webp</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/more/texty/images/rich-text-light.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://airyaudio.com/more/texty/privacy.html</loc>
+        <lastmod>2026-12-03</lastmod>
+    </url>
 </urlset>

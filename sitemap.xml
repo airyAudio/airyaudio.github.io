@@ -29,16 +29,16 @@
     </url>
     <url>
         <loc>https://airyaudio.com/more/airy-windows/</loc>
-        <lastmod>2026-11-25</lastmod>
+        <lastmod>2026-12-12</lastmod>
         <image:image><image:loc>https://airyaudio.com/more/airy-windows/images/player.webp</image:loc></image:image>
         <image:image><image:loc>https://airyaudio.com/more/airy-windows/images/light-dark.webp</image:loc></image:image>
         <image:image><image:loc>https://airyaudio.com/more/airy-windows/images/dynamic.webp</image:loc></image:image>
-        <image:image><image:loc>https://airyaudio.com/more/airy-windows/images/equalizer-info.webp</image:loc></image:image>
-        <image:image><image:loc>https://airyaudio.com/more/airy-windows/images/cover-mode.webp</image:loc></image:image>
-        <image:image><image:loc>https://airyaudio.com/more/airy-windows/images/playlist-views.webp</image:loc></image:image>
-        <image:image><image:loc>https://airyaudio.com/more/airy-windows/images/pin-artist.webp</image:loc></image:image>
         <image:image><image:loc>https://airyaudio.com/more/airy-windows/images/album-view.webp</image:loc></image:image>
-        <image:image><image:loc>https://airyaudio.com/more/airy-windows/images/equalizer-presets.webp</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/more/airy-windows/images/up-next.webp</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/more/airy-windows/images/one-line.webp</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/more/airy-windows/images/compact.webp</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/more/airy-windows/images/equalizer-info.webp</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/more/airy-windows/images/queue.webp</image:loc></image:image>
         <image:image><image:loc>https://airyaudio.com/more/airy-windows/images/cover-playlist.webp</image:loc></image:image>
     </url>
     <url>

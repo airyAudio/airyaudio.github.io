@@ -618,6 +618,7 @@ footer a { color: var(--text-2); }
 .apps-page h1 { font-size: clamp(2.2em, 6vw, 3.2em); letter-spacing: -0.03em; margin: 0 0 10px; line-height: 1.1; }
 
 .apps-list { display: flex; flex-direction: column; gap: 18px; max-width: 1000px; margin: 0 auto; }
+.apps-list.apps-overview { margin-top: 56px; }
 
 .app-card {
     display: grid;

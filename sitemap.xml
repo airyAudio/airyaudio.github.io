@@ -83,7 +83,11 @@
     </url>
     <url>
         <loc>https://airyaudio.com/more/grepy/</loc>
-        <lastmod>2026-11-18</lastmod>
+        <lastmod>2026-12-13</lastmod>
+        <image:image><image:loc>https://airyaudio.com/more/grepy/images/search-light.webp</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/more/grepy/images/nested-dark.webp</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/more/grepy/images/options-light.webp</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/more/grepy/images/search-dark.webp</image:loc></image:image>
         <image:image><image:loc>https://airyaudio.com/more/grepy/images/og-image.jpg</image:loc></image:image>
     </url>
     <url>

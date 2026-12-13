@@ -32,6 +32,12 @@
         "applicationCategory": "DeveloperApplication",
         "operatingSystem": "macOS 14 or later",
         "inLanguage": "en",
+        "screenshot": [
+            "https://airyaudio.com/more/grepy/images/search-light.webp",
+            "https://airyaudio.com/more/grepy/images/nested-dark.webp",
+            "https://airyaudio.com/more/grepy/images/options-light.webp",
+            "https://airyaudio.com/more/grepy/images/search-dark.webp"
+        ],
         "featureList": [
             "Search folders, files and archives inside archives: zip, tar, tgz, gz, xz, bz2, zst, 7z, rar and more",
             "Regex or plain text, case and whole-word matching, context lines",
@@ -82,24 +88,8 @@
             </div>
             <p class="cta-note">Coming soon to the Mac App Store. macOS 14 Sonoma or later.</p>
             </div>
-            <div class="grep-mock" role="img" aria-label="An illustration of Grepy: the search ERROR|timeout in Regex mode finds lines in server.log inside a tar.gz archive and in worker.log inside a gz file inside a zip">
-                <div class="gm-top">
-                    <span class="gm-lights"><i></i><i></i><i></i></span>
-                </div>
-                <div class="gm-card">
-                    <div class="gm-row"><span class="gm-label">Search in</span><span class="gm-field">~/Logs, backup.zip</span><span class="gm-btn">Choose…</span><span class="gm-btn">Clear</span></div>
-                    <div class="gm-row"><span class="gm-label">Search for</span><span class="gm-field gm-mono">ERROR|timeout</span><span class="gm-seg"><span>Text</span><span class="on">Regex</span></span><span class="gm-btn">Aa</span><span class="gm-btn">Word</span></div>
-                </div>
-                <div class="gm-results">
-                    <div class="gm-head"><span class="gm-chev">⌄</span><span class="gm-path">logs/2026-10-31.tar.gz/app/server.log</span><span class="gm-badge">2</span></div>
-                    <div class="gm-line"><span class="gm-n">1203</span><span>2026-10-31 09:14:01 INFO  charge started</span></div>
-                    <div class="gm-line hit"><span class="gm-n">1204</span><span>2026-10-31 09:14:02 <mark>ERROR</mark> payment <mark>timeout</mark> after 30 s</span></div>
-                    <div class="gm-line"><span class="gm-n gm-sep">···</span><span></span></div>
-                    <div class="gm-line hit"><span class="gm-n">1219</span><span>2026-10-31 09:14:31 <mark>ERROR</mark> retry 3 of 3 failed</span></div>
-                    <div class="gm-head"><span class="gm-chev">⌄</span><span class="gm-path">backup.zip/nested/worker.log.gz/worker.log</span><span class="gm-badge">1</span></div>
-                    <div class="gm-line hit"><span class="gm-n">88</span><span>Oct 31 09:14:05 <mark>ERROR</mark> queue is full</span></div>
-                </div>
-                <div class="gm-status"><span>3 matches in 2 files</span><span class="gm-dim">Disk used: 12.4 MB</span></div>
+            <div class="hero-shot bare zoomable">
+                <img src="images/search-light.webp" width="2000" height="1308" alt="Grepy searching ~/Logs for ERROR|timeout in Regex mode: the file tree with a tar.gz and a zip on the left, the matches in auth.log inside the tar.gz with lines of context in the middle, and the file itself on the right">
             </div>
         </div>
     </div>
@@ -142,6 +132,39 @@
                     <div class="icon-badge pink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6z"/></svg></div>
                     <h3>Private and sandboxed</h3>
                     <p>Grepy reads only what you choose and changes nothing. Archives are opened with macOS's own libarchive, inside the App Sandbox, and no data leaves your Mac.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Showcases -->
+    <section>
+        <div class="wrap">
+            <div class="showcase reveal">
+                <div class="shot bare zoomable"><img src="images/nested-dark.webp" width="2000" height="1308" loading="lazy" alt="Grepy in Dark: the search queue is full finds 13 matches in worker.log inside worker.log.gz inside a zip, with the file tree filtered to worker"></div>
+                <div>
+                    <span class="tag">Archives inside archives</span>
+                    <h3>As deep as they go.</h3>
+                    <p>A zip with a gz inside, and a log inside that: Grepy opens each one for you and shows the whole path, like <code>backup.zip/nested/worker.log.gz/worker.log</code>.</p>
+                    <p>The tree shows what's inside every archive before you search. Type in Filter file names, and only the matching files stay.</p>
+                </div>
+            </div>
+            <div class="showcase flip reveal">
+                <div class="shot bare zoomable"><img src="images/options-light.webp" width="2000" height="1308" loading="lazy" alt="Grepy with Options open: Include *, Exclude *.zip and *.jpg, 2 lines before and 3 after, a time from 2026-11-18 09:12 to 09:17, and the tree filtered to payments.log"></div>
+                <div>
+                    <span class="tag">Options</span>
+                    <h3>Narrow it down.</h3>
+                    <p>Set From and To, and Grepy keeps only the lines in between, whatever time format the log uses.</p>
+                    <p>Include and exclude file masks, lines of context before and after, and extra filters with AND or OR. With Options closed, the line next to it shows what's on.</p>
+                </div>
+            </div>
+            <div class="showcase reveal">
+                <div class="shot bare zoomable"><img src="images/search-dark.webp" width="2000" height="1308" loading="lazy" alt="Grepy in Dark: the match on line 574 of auth.log is selected, and the viewer on the right shows the same line highlighted in the file"></div>
+                <div>
+                    <span class="tag">Viewer</span>
+                    <h3>See it in its file.</h3>
+                    <p>Click a match, and the file opens on the right at that line, with line numbers and every match highlighted. Press <kbd>⌘</kbd><kbd>F</kbd> to find in it.</p>
+                    <p>Copy a line, a path or all the matches at once, or show the file in Finder.</p>
                 </div>
             </div>
         </div>

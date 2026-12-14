@@ -21,7 +21,7 @@
     </url>
     <url>
         <loc>https://airyaudio.com/apps/</loc>
-        <lastmod>2026-12-13</lastmod>
+        <lastmod>2026-12-14</lastmod>
     </url>
     <url>
         <loc>https://airyaudio.com/more/</loc>
@@ -139,5 +139,20 @@
     <url>
         <loc>https://airyaudio.com/more/texty/privacy.html</loc>
         <lastmod>2026-12-03</lastmod>
+    </url>
+    <url>
+        <loc>https://airyaudio.com/more/texty-windows/</loc>
+        <lastmod>2026-12-14</lastmod>
+        <image:image><image:loc>https://airyaudio.com/more/texty-windows/images/og-image.jpg</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/more/texty-windows/images/split-light.webp</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/more/texty-windows/images/split-dark.webp</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/more/texty-windows/images/preview-light.webp</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/more/texty-windows/images/code-dark.webp</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/more/texty-windows/images/rich-text-light.webp</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/more/texty-windows/images/rich-text-dark.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://airyaudio.com/more/texty-windows/privacy.html</loc>
+        <lastmod>2026-12-14</lastmod>
     </url>
 </urlset>

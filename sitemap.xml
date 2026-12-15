@@ -25,7 +25,7 @@
     </url>
     <url>
         <loc>https://airyaudio.com/more/</loc>
-        <lastmod>2026-11-18</lastmod>
+        <lastmod>2026-12-15</lastmod>
     </url>
     <url>
         <loc>https://airyaudio.com/apps/airy-windows/</loc>
@@ -167,6 +167,24 @@
     </url>
     <url>
         <loc>https://airyaudio.com/apps/grepy-windows/privacy.html</loc>
+        <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+        <loc>https://airyaudio.com/apps/mixy/</loc>
+        <lastmod>2026-12-15</lastmod>
+        <image:image><image:loc>https://airyaudio.com/apps/mixy/images/decks-dark.webp</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/apps/mixy/images/decks-light.webp</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/apps/mixy/images/browse.webp</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/apps/mixy/images/pads.webp</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/apps/mixy/images/around-jog.webp</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/apps/mixy/images/waveforms.webp</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/apps/mixy/images/backlight.webp</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/apps/mixy/images/no-mixer.webp</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/apps/mixy/images/turntable.webp</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/apps/mixy/images/classic.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://airyaudio.com/apps/mixy/privacy.html</loc>
         <lastmod>2026-12-15</lastmod>
     </url>
 </urlset>

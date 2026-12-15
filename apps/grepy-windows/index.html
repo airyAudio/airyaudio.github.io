@@ -3,13 +3,304 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Moved - Airy Audio</title>
-    <link rel="canonical" href="https://airyaudio.com/more/grepy-windows/">
-    <meta name="robots" content="noindex, follow">
-    <meta http-equiv="refresh" content="0; url=/more/grepy-windows/">
-    <script>location.replace("/more/grepy-windows/" + location.search + location.hash);</script>
+    <title>Grepy for Windows - Search Logs, Folders and Archives Inside Archives</title>
+    <meta name="description" content="Grepy searches logs, folders and nested archives on your PC: zip, 7z, rar, tar, gz, xz, zstd and more, with regex, a time filter for any log format and a file tree. Coming soon to the Microsoft Store.">
+    <link rel="canonical" href="https://airyaudio.com/apps/grepy-windows/">
+    <meta name="robots" content="index, follow">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0d0d0f" media="(prefers-color-scheme: dark)">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Airy Audio">
+    <meta property="og:url" content="https://airyaudio.com/apps/grepy-windows/">
+    <meta property="og:title" content="Grepy for Windows: coming soon">
+    <meta property="og:description" content="Search logs, folders and archives inside archives, without unpacking anything yourself.">
+    <meta property="og:image" content="https://airyaudio.com/apps/grepy-windows/images/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://airyaudio.com/apps/grepy-windows/images/og-image.jpg">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "@id": "https://airyaudio.com/apps/grepy-windows/#app",
+        "name": "Grepy for Windows",
+        "description": "A Windows app for grep searches in logs, folders and nested archives: regex or text, a time filter for common log formats, include and exclude masks, context lines and a file tree.",
+        "url": "https://airyaudio.com/apps/grepy-windows/",
+        "image": "https://airyaudio.com/apps/grepy-windows/images/og-image.jpg",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Windows 10 version 2004 or later, Windows 11",
+        "inLanguage": "en",
+        "screenshot": [
+            "https://airyaudio.com/apps/grepy-windows/images/search-light.webp",
+            "https://airyaudio.com/apps/grepy-windows/images/tree-dark.webp",
+            "https://airyaudio.com/apps/grepy-windows/images/options-light.webp",
+            "https://airyaudio.com/apps/grepy-windows/images/viewer-dark.webp",
+            "https://airyaudio.com/apps/grepy-windows/images/settings-light.webp"
+        ],
+        "featureList": [
+            "Search folders, files and archives inside archives: zip, 7z, rar, tar, gz, bz2, xz, zstd, cab, iso and more",
+            "Regex or plain text, case and whole-word matching, context lines",
+            "Time filter for common log formats",
+            "File tree with checkboxes and a file name filter",
+            "Extra filters with AND, OR and NOT",
+            "No data collected"
+        ],
+        "publisher": {
+            "@type": "Organization",
+            "name": "Airy Audio",
+            "url": "https://airyaudio.com/",
+            "email": "support@airyaudio.com",
+            "logo": "https://airyaudio.com/images/icon-512.png"
+        }
+    }
+    </script>
+    <link rel="icon" type="image/png" sizes="64x64" href="images/icon-64.png">
+    <link rel="apple-touch-icon" href="images/icon-180.png">
+    <link rel="stylesheet" href="../../style.css">
 </head>
 <body>
-    <p>This page has moved to <a href="/more/grepy-windows/">https://airyaudio.com/more/grepy-windows/</a>.</p>
+
+<header class="nav">
+    <div class="wrap">
+        <a class="brand" href="#top"><img src="images/icon-64.png" alt="">Grepy<span class="brand-sub">&nbsp;for Windows</span></a>
+        <nav class="nav-links">
+            <a href="../../apps/">Apps</a>
+            <a class="hide-sm" href="#features">Features</a>
+            <a class="hide-sm" href="#upgrade">Upgrade</a>
+            <a href="#support">Support</a>
+            <a href="privacy.html">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main id="top">
+
+    <!-- Hero -->
+    <div class="hero hero-wide">
+        <div class="wrap hero-grid">
+            <div class="hero-text">
+            <div class="hero-icon hero-icon-plain"><img src="images/icon-512.png" width="128" height="128" alt="Grepy app icon"></div>
+            <h1><span class="hero-kicker">Grepy for Windows</span>Find the line.<br><span class="gradient-text">Even deep in an archive.</span></h1>
+            <p class="lead">Grepy searches logs, folders and archives inside archives on your PC. Drop in a folder or a zip, type what you look for, and get every matching line with its file, line number and time. You never unpack anything yourself.</p>
+            <div class="cta-row">
+                <a class="btn btn-blue" href="#features">See Features</a>
+                <a class="btn" href="mailto:support@airyaudio.com?subject=Grepy%20for%20Windows">Tell Me When It's Out</a>
+            </div>
+            <p class="cta-note">Coming soon to the Microsoft Store. Windows 10 and 11.</p>
+            </div>
+            <div class="hero-shot bare zoomable">
+                <img src="images/search-light.webp" width="2000" height="1304" alt="Grepy for Windows searching Logs for error: the file tree with a tar.gz and a zip on the left, the matches in cron.log inside the zip with lines of context in the middle, and the file itself on the right">
+            </div>
+        </div>
+    </div>
+
+    <!-- Highlights -->
+    <section id="features">
+        <div class="wrap">
+            <div class="section-head reveal">
+                <span class="eyebrow">Why Grepy</span>
+                <h2>grep, with a window around it.</h2>
+                <p>Everything you'd do with grep, zgrep and a few pipes, in one Windows app, with a tree of what you search and a viewer for what you find.</p>
+            </div>
+            <div class="grid reveal">
+                <div class="card">
+                    <div class="icon-badge blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8"/><path d="M1 3h22v5H1zM10 12h4"/></svg></div>
+                    <h3>Archives inside archives</h3>
+                    <p>zip, 7z, rar, tar, tgz, gz, bz2, xz, zstd, cab, iso, jar and more, opened one inside another, up to 10 levels deep. Each match shows its full path, through every archive.</p>
+                </div>
+                <div class="card">
+                    <div class="icon-badge purple"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M8 11h6"/></svg></div>
+                    <h3>Regex or text</h3>
+                    <p>A regular expression or plain text, match case (Aa) and whole words, lines of context before and after, and include and exclude masks for file names.</p>
+                </div>
+                <div class="card">
+                    <div class="icon-badge orange"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+                    <h3>Filter by time</h3>
+                    <p>Keep only the lines from the minutes that matter. Grepy reads the usual log times: ISO, 31/10/2026, Oct 31, Apache, epoch and time only.</p>
+                </div>
+                <div class="card">
+                    <div class="icon-badge green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h6M4 4v16M4 12h6M4 20h6"/><rect x="12" y="2" width="9" height="4" rx="1"/><rect x="12" y="10" width="9" height="4" rx="1"/><rect x="12" y="18" width="9" height="4" rx="1"/></svg></div>
+                    <h3>A tree of your files</h3>
+                    <p>The sidebar shows every folder, file and archive. Tick what to search, and filter the tree by file name. Part of Grepy Upgrade.</p>
+                </div>
+                <div class="card">
+                    <div class="icon-badge red"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg></div>
+                    <h3>More filters</h3>
+                    <p>Add filters with AND and OR, or NOT to drop the lines you don't want. 100,000 matches still scroll smoothly.</p>
+                </div>
+                <div class="card">
+                    <div class="icon-badge pink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6z"/></svg></div>
+                    <h3>Private</h3>
+                    <p>Grepy reads only what you choose and changes nothing. Archives are opened with Windows' own archive engine, and no data leaves your PC.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Showcases -->
+    <section>
+        <div class="wrap">
+            <div class="showcase reveal">
+                <div class="shot bare zoomable"><img src="images/tree-dark.webp" width="2000" height="1304" loading="lazy" alt="Grepy for Windows in Dark: timeout found in 4 files, with the tree filtered to log showing every log inside the folders, the tar.gz and the zip"></div>
+                <div>
+                    <span class="tag">Archives inside archives</span>
+                    <h3>As deep as they go.</h3>
+                    <p>A zip with a gz inside, and a log inside that: Grepy opens each one for you and shows the whole path, like <code>backup.zip\nested\worker.log.gz\worker.log</code>.</p>
+                    <p>The tree shows what's inside every archive before you search. Type in Filter file names, and only the matching files stay.</p>
+                </div>
+            </div>
+            <div class="showcase flip reveal">
+                <div class="shot bare zoomable"><img src="images/options-light.webp" width="2000" height="1304" loading="lazy" alt="Grepy for Windows with Options open: Include *.log, 2 lines before and 3 after, a time from 2026-11-18 09:00 to 18:00, and two NOT filters for disk usage and payments"></div>
+                <div>
+                    <span class="tag">Options</span>
+                    <h3>Narrow it down.</h3>
+                    <p>Set From and To, and Grepy keeps only the lines in between, whatever time format the log uses.</p>
+                    <p>Include and exclude file masks, lines of context before and after, and extra filters with AND, OR and NOT. With Options closed, the line next to it shows what's on.</p>
+                </div>
+            </div>
+            <div class="showcase reveal">
+                <div class="shot bare zoomable"><img src="images/viewer-dark.webp" width="2000" height="1304" loading="lazy" alt="Grepy for Windows in Dark: WARN matches in payments.log, and the viewer on the right finding session in the file, 2 of 122"></div>
+                <div>
+                    <span class="tag">Viewer</span>
+                    <h3>See it in its file.</h3>
+                    <p>Click a match, and the file opens on the right at that line, with line numbers and every match highlighted. Press <kbd>Ctrl</kbd><kbd>F</kbd> to find in it, and <kbd>F3</kbd> for the next one.</p>
+                    <p>Copy a line, a path or all the matches at once, or show the file in Explorer.</p>
+                </div>
+            </div>
+            <div class="showcase flip reveal">
+                <div class="shot bare zoomable medium"><img src="images/settings-light.webp" width="1332" height="947" loading="lazy" alt="Grepy Settings: match limit 100 000, context lines 2 before and 3 after, files to exclude, and Clear History"></div>
+                <div>
+                    <span class="tag">Settings</span>
+                    <h3>Start the way you like.</h3>
+                    <p>Pick how many matches a search may find, and the lines of context and files to skip that Grepy starts with after you press Clear.</p>
+                    <p>Grepy follows Windows: Light or Dark, and your accent color.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Free and Upgrade -->
+    <section id="upgrade">
+        <div class="wrap">
+            <div class="section-head reveal">
+                <span class="eyebrow">Free and Upgrade</span>
+                <h2>Free to search. One purchase for the tree.</h2>
+                <p>Try every feature of Grepy Upgrade free for 14 days. Then keep everything with Grepy Upgrade, a one-time in-app purchase that is yours forever. Or go on with the free version.</p>
+            </div>
+            <div class="plans reveal">
+                <div class="card plan">
+                    <h3>Grepy</h3>
+                    <p class="plan-sub">Free</p>
+                    <ul>
+                        <li>Search folders, files and archives inside archives</li>
+                        <li>Text or Regex, match case and whole words</li>
+                        <li>Filter by time, file masks and lines of context</li>
+                        <li>More filters with AND, OR and NOT</li>
+                        <li>The viewer with every match highlighted</li>
+                        <li>Copy lines, paths and all matches</li>
+                    </ul>
+                </div>
+                <div class="card plan upgrade">
+                    <h3><span class="gradient-text">Grepy Upgrade</span></h3>
+                    <p class="plan-sub">One-time purchase</p>
+                    <ul>
+                        <li><strong>The file tree:</strong> every folder, file and archive in the sidebar</li>
+                        <li><strong>Inside archives:</strong> see what's in each one before you search</li>
+                        <li><strong>Tick what to search:</strong> only the files you check</li>
+                        <li><strong>Filter file names</strong> in the tree, by text or regex</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="plans-cta reveal">
+                <p class="cta-note">Without Grepy Upgrade, Grepy searches everything you add, with no sidebar.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support -->
+    <section id="support">
+        <div class="wrap">
+            <div class="section-head reveal">
+                <span class="eyebrow">Support</span>
+                <h2>Coming soon.</h2>
+                <p>Grepy for Windows isn't out yet. Write to us if you want to know when it is, or if you have a log it should handle.</p>
+            </div>
+            <div class="faq reveal">
+                <h3 class="faq-title">Frequently asked questions</h3>
+                <details>
+                    <summary>When will Grepy for Windows be available?</summary>
+                    <p>Soon, on the Microsoft Store. This page will have the link as soon as it's there.</p>
+                </details>
+                <details>
+                    <summary>Which PCs will it run on?</summary>
+                    <p>Windows 10 version 2004 or later and Windows 11, on x64 and ARM64 PCs.</p>
+                </details>
+                <details>
+                    <summary>Does Grepy change my files or archives?</summary>
+                    <p>No. It only reads them. Archives are unpacked into Grepy's own temporary folder, so a second search doesn't unpack them again. The space they take shows as Disk used, and they are deleted when you press Clear, when you choose Remove Extracted Files and when you close Grepy.</p>
+                </details>
+                <details>
+                    <summary>Which archive formats does it open?</summary>
+                    <p>zip, 7z, rar, tar, tgz, gz, bz2, xz, zstd, cab, iso, cpio, jar and the other formats Windows' own archive engine reads, also one inside another.</p>
+                </details>
+                <details>
+                    <summary>Are there keyboard shortcuts?</summary>
+                    <p><kbd>Enter</kbd> starts the search and <kbd>Esc</kbd> stops it. <kbd>Ctrl</kbd><kbd>O</kbd> chooses a folder, <kbd>Ctrl</kbd><kbd>B</kbd> shows the file tree, and <kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>C</kbd> copies all matches. You can also drag folders, files and archives onto the window.</p>
+                </details>
+                <details>
+                    <summary>Is Grepy Upgrade a subscription?</summary>
+                    <p>No. It is a one-time purchase. The 14-day free trial starts only when you choose it, and when it ends Grepy goes on as the free version.</p>
+                </details>
+                <details>
+                    <summary>Is there Grepy for Mac?</summary>
+                    <p>Yes, <a href="../grepy/">Grepy for Mac</a> is coming soon too.</p>
+                </details>
+                <details>
+                    <summary>Does Grepy collect any data?</summary>
+                    <p>No. See the <a href="privacy.html">Privacy Policy</a>.</p>
+                </details>
+            </div>
+            <div class="card contact">
+                <h3>Want to know when it's out?</h3>
+                <p>Write to us, and we'll let you know.</p>
+                <a class="btn btn-primary" href="mailto:support@airyaudio.com?subject=Grepy%20for%20Windows">support@airyaudio.com</a>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <div class="wrap">
+        <span>© 2026 Airy Audio</span>
+        <nav>
+            <a href="../../guides/">Guides</a>
+            <a href="#support">Support</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="../grepy/">Grepy for Mac</a>
+            <a href="../../apps/">Apps</a>
+            <a href="mailto:support@airyaudio.com">Contact</a>
+        </nav>
+    </div>
+</footer>
+
+<script>
+// Fade sections in while scrolling (skipped with Reduce Motion).
+(function () {
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!reduce && 'IntersectionObserver' in window) {
+        document.documentElement.classList.add('js-reveal');
+        var io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (e) {
+                if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+            });
+        }, { rootMargin: '0px 0px -8% 0px' });
+        document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+    }
+})();
+</script>
+
 </body>
 </html>

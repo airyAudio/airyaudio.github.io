@@ -21,11 +21,11 @@
     </url>
     <url>
         <loc>https://airyaudio.com/apps/</loc>
-        <lastmod>2026-12-17</lastmod>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://airyaudio.com/more/</loc>
-        <lastmod>2026-12-17</lastmod>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://airyaudio.com/apps/airy-windows/</loc>
@@ -171,7 +171,7 @@
     </url>
     <url>
         <loc>https://airyaudio.com/apps/mixy/</loc>
-        <lastmod>2026-12-25</lastmod>
+        <lastmod>2026-12-26</lastmod>
         <image:image><image:loc>https://airyaudio.com/apps/mixy/images/decks-dark.webp</image:loc></image:image>
         <image:image><image:loc>https://airyaudio.com/apps/mixy/images/decks-light.webp</image:loc></image:image>
         <image:image><image:loc>https://airyaudio.com/apps/mixy/images/browse.webp</image:loc></image:image>
@@ -186,6 +186,21 @@
     </url>
     <url>
         <loc>https://airyaudio.com/apps/mixy/privacy.html</loc>
-        <lastmod>2026-12-15</lastmod>
+        <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+        <loc>https://airyaudio.com/apps/mixy-windows/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <image:image><image:loc>https://airyaudio.com/apps/mixy-windows/images/decks-dark.webp</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/apps/mixy-windows/images/decks-light.webp</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/apps/mixy-windows/images/browse.webp</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/apps/mixy-windows/images/pads.webp</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/apps/mixy-windows/images/around-jog.webp</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/apps/mixy-windows/images/waveforms.webp</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/apps/mixy-windows/images/club-player.webp</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/apps/mixy-windows/images/no-mixer.webp</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/apps/mixy-windows/images/turntable.webp</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/apps/mixy-windows/images/turntable-light.webp</image:loc></image:image>
+        <image:image><image:loc>https://airyaudio.com/apps/mixy-windows/images/classic.webp</image:loc></image:image>
     </url>
 </urlset>

@@ -213,7 +213,7 @@
                 </div>
                 <div class="card">
                     <h3>Permissions</h3>
-                    <p><strong>Accessibility</strong> (on macOS 27: <strong>Device Control and Data Access</strong>) lets the app change wheel scrolling and side-button clicks as they happen.</p>
+                    <p><strong>Accessibility</strong> (on macOS 27: <strong>System &amp; App Protection Override</strong>) lets the app change wheel scrolling and side-button clicks as they happen. On macOS 27, confirm each line in the list with <strong>OK</strong>, then choose <strong>Allow</strong>.</p>
                     <p><strong>Input Monitoring</strong> lets it set your mouse's pointer speed and acceleration.</p>
                     <p>Nothing you type, click or move is recorded. While a permission is off, the menu shows <strong>Allow Accessibility Access…</strong> or <strong>Allow Input Monitoring…</strong>, which opens the right page in System Settings.</p>
                 </div>
@@ -245,16 +245,17 @@
                 <details>
                     <summary>Does it change my trackpad?</summary>
                     <p>No. Trackpads, the Magic Mouse and other smooth-scrolling devices are never changed. Your trackpad keeps its own direction, Natural Scrolling included.</p>
+                    <p>Only the double-click speed is shared: macOS has one for all devices, so with Motion on it is in Windows' range for the trackpad too.</p>
                 </details>
                 <details>
                     <summary>In which apps do the side buttons work?</summary>
-                    <p>In Safari, Finder, App Store, System Settings, Help, Music and TV the buttons press Back and Forward, <kbd>⌘[</kbd> / <kbd>⌘]</kbd>, with the keys of your keyboard layout, and in Xcode <kbd>⌃⌘←</kbd> / <kbd>⌃⌘→</kbd>. Chrome, Edge, Firefox, Brave, Arc, VS Code and JetBrains IDEs handle the buttons themselves and get the clicks unchanged.</p>
+                    <p>In Safari, Finder, App Store, System Settings, Help, Music and TV the buttons press Back and Forward, <kbd>⌘[</kbd> / <kbd>⌘]</kbd>, with the keys of your keyboard layout, and in Xcode <kbd>⌃⌘←</kbd> / <kbd>⌃⌘→</kbd>. Chrome, Edge, Firefox, Brave, Arc, Opera, Vivaldi, VS Code, Cursor and JetBrains IDEs handle the buttons themselves and get the clicks unchanged.</p>
                     <p>In other apps the clicks pass through unchanged, so a button never shifts text in an editor. Back and Forward go to the active app, not to the window under the pointer.</p>
                     <p>On keyboard layouts with no <kbd>[</kbd> and <kbd>]</kbd> keys, such as German, French, Spanish, Italian or Swedish, the clicks pass through unchanged in those apps. Xcode works on every layout.</p>
                 </details>
                 <details>
                     <summary>How do I set the pointer speed?</summary>
-                    <p>With Motion on, use <strong>System Settings &gt; Mouse &gt; Tracking speed</strong>. Its middle position is Windows' default, 10 of 20, and each step left or right is about two Windows steps.</p>
+                    <p>With Motion on, use <strong>System Settings &gt; Mouse &gt; Tracking speed</strong>. Its middle position is Windows' default, 10 of 20, and each step left or right is about two Windows steps. macOS's own Pointer acceleration switch has no effect while Motion is on: Precision decides instead.</p>
                     <p>With Precision off the speed is constant, as Windows' rule gives it. That one speed is calculated, not measured on a PC.</p>
                 </details>
                 <details>

@@ -85,7 +85,7 @@
     <div class="hero hero-wide">
         <div class="wrap hero-grid">
             <div class="hero-text">
-            <div class="hero-icon"><img src="images/icon-512.png" width="128" height="128" alt="Brightly app icon"></div>
+            <div class="hero-icon"><img src="images/icon-512.png" srcset="images/icon-256.png 256w, images/icon-512.png 512w" sizes="(max-width: 600px) 104px, 128px" width="128" height="128" alt="Brightly app icon"></div>
             <h1><span class="hero-kicker">Brightly for Mac</span>Every display.<br><span class="gradient-text">One slider each.</span></h1>
             <p class="lead">A small menu bar app for the brightness of all your screens: the Mac's own display, Apple displays and external monitors. Open the menu, scroll over the icon, or press a key.</p>
             <div class="cta-row">
@@ -103,12 +103,11 @@
     <!-- Highlights -->
     <section id="features">
         <div class="wrap">
-            <div class="section-head reveal">
-                <span class="eyebrow">Why Brightly</span>
+            <div class="section-head">
                 <h2>All your screens, right in the menu bar.</h2>
                 <p>macOS changes the brightness of its own displays only. Brightly changes the monitors too, each on its own or all together.</p>
             </div>
-            <div class="grid reveal">
+            <div class="grid">
                 <div class="card">
                     <div class="icon-badge blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
                     <h3>Every display</h3>
@@ -146,28 +145,25 @@
     <!-- Showcases -->
     <section>
         <div class="wrap">
-            <div class="showcase reveal">
+            <div class="showcase">
                 <div class="shot zoomable"><img src="images/keys.webp" width="2000" height="1250" loading="lazy" alt="The Brightly indicator under the menu bar: a glass capsule with a sun and level segments, shown while a key changes the brightness"></div>
                 <div>
-                    <span class="tag">Keys</span>
                     <h3>Brighter at a keystroke.</h3>
                     <p>The brightness keys change your external monitors the way macOS changes its own displays, in sixteen steps. With <kbd>⌃</kbd> they move a Studio Display and your other monitors together.</p>
                     <p>Prefer a shortcut? Choose arrow keys, brackets, comma and period, Page Up and Page Down, or minus and plus. It's off until you pick one.</p>
                 </div>
             </div>
-            <div class="showcase flip reveal">
+            <div class="showcase flip">
                 <div class="shot zoomable"><img src="images/scroll.webp" width="2000" height="1250" loading="lazy" alt="The tip under Brightly's menu bar icon with the main display's name and brightness, while scrolling over the icon"></div>
                 <div>
-                    <span class="tag">Scrolling</span>
                     <h3>Scroll over the icon.</h3>
                     <p>Scrolling over the sun changes the main display, the one with the menu bar. Up or right is brighter, whatever your Natural scrolling setting is.</p>
                     <p>Scroll over a slider in the menu to change that one display.</p>
                 </div>
             </div>
-            <div class="showcase reveal">
+            <div class="showcase">
                 <div class="shot zoomable"><img src="images/commands.webp" width="2000" height="1250" loading="lazy" alt="Brightly's commands menu: Open at Login, Keyboard Shortcut, Detect Displays, Display Settings and Quit Brightly"></div>
                 <div>
-                    <span class="tag">Commands</span>
                     <h3>Set up in a click.</h3>
                     <p>Right-click the icon for Open at Login, Keyboard Shortcut, Detect Displays and Display Settings. Click a display's name in the menu to choose which displays the keys and scrolling change.</p>
                     <p>Brightly never saves or restores the brightness. It reads each display every time, so a change made with the monitor's own buttons is kept.</p>
@@ -179,12 +175,11 @@
     <!-- Download -->
     <section id="download">
         <div class="wrap">
-            <div class="section-head reveal">
-                <span class="eyebrow">Free download</span>
+            <div class="section-head">
                 <h2>Get Brightly for Mac.</h2>
                 <p>Changing a monitor's brightness needs parts of macOS that Mac App Store apps can't use. So Brightly comes from this site, signed and checked by Apple.</p>
             </div>
-            <div class="plans plans-one reveal">
+            <div class="plans plans-one">
                 <div class="card plan upgrade">
                     <h3><span class="gradient-text">Brightly</span></h3>
                     <p class="plan-sub">Free download from this site</p>
@@ -207,11 +202,10 @@
     <!-- Support -->
     <section id="support">
         <div class="wrap">
-            <div class="section-head reveal">
-                <span class="eyebrow">Support</span>
+            <div class="section-head">
                 <h2>How can we help?</h2>
             </div>
-            <div class="support-grid reveal">
+            <div class="support-grid">
                 <div class="card">
                     <h3>Installing Brightly</h3>
                     <ol>
@@ -227,13 +221,13 @@
                     <p>On Intel Macs, the built-in screen and Apple displays work; other monitors don't. Some ports don't pass DDC/CI at all: the HDMI port of some M1 Macs, most DisplayLink docks and TVs. Such a display isn't listed.</p>
                 </div>
             </div>
-            <div class="card guide-links reveal">
+            <div class="card guide-links">
                 <h3>Guides</h3>
                 <ul>
                     <li><a href="../../guides/">All guides →</a></li>
                 </ul>
             </div>
-            <div class="faq reveal">
+            <div class="faq">
                 <h3 class="faq-title">Frequently asked questions</h3>
                 <details>
                     <summary>Which Macs does it run on?</summary>
@@ -297,27 +291,16 @@
 </dialog>
 
 <script>
-// Fade sections in while scrolling (skipped with Reduce Motion), and
-// open screenshots full size on click.
+// Open screenshots full size on click.
 (function () {
-    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (!reduce && 'IntersectionObserver' in window) {
-        document.documentElement.classList.add('js-reveal');
-        var io = new IntersectionObserver(function (entries) {
-            entries.forEach(function (e) {
-                if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-            });
-        }, { rootMargin: '0px 0px -8% 0px' });
-        document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
-    }
-
     var box = document.querySelector('.lightbox');
     if (!box || typeof box.showModal !== 'function') return;
     var big = box.querySelector('img');
     document.querySelectorAll('.zoomable img').forEach(function (img) {
         img.tabIndex = 0;
         img.setAttribute('role', 'button');
-        function open() { big.src = img.currentSrc || img.src; big.alt = img.alt; box.showModal(); }
+        // The page may show a smaller copy (-1200): open the original.
+        function open() { big.src = (img.currentSrc || img.src).replace('-1200.webp', '.webp'); big.alt = img.alt; box.showModal(); }
         img.addEventListener('click', open);
         img.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
     });

@@ -91,7 +91,7 @@
     <div class="hero hero-wide">
         <div class="wrap hero-grid">
             <div class="hero-text">
-            <div class="hero-icon hero-icon-plain"><img src="images/icon-512.png" width="128" height="128" alt="Grepy app icon"></div>
+            <div class="hero-icon hero-icon-plain"><img src="images/icon-512.png" srcset="images/icon-256.png 256w, images/icon-512.png 512w" sizes="(max-width: 600px) 104px, 128px" width="128" height="128" alt="Grepy app icon"></div>
             <h1><span class="hero-kicker">Grepy for Windows</span>Find the line.<br><span class="gradient-text">Even deep in an archive.</span></h1>
             <p class="lead">Grepy searches logs, folders and archives inside archives on your PC. Drop in a folder or a zip, type what you look for, and get every matching line with its file, line number and time. You never unpack anything yourself.</p>
             <div class="cta-row">
@@ -101,7 +101,7 @@
             <p class="cta-note">In the Microsoft Store. Windows 10 and 11. Try every feature free for 14 days.</p>
             </div>
             <div class="hero-shot bare zoomable">
-                <img src="images/search-light.webp" width="2000" height="1304" alt="Grepy for Windows searching Logs for error: the file tree with a tar.gz and a zip on the left, the matches in cron.log inside the zip with lines of context in the middle, and the file itself on the right">
+                <img src="images/search-light.webp" srcset="images/search-light-1200.webp 1200w, images/search-light.webp 2000w" sizes="(max-width: 1120px) 90vw, 1080px" width="2000" height="1304" alt="Grepy for Windows searching Logs for error: the file tree with a tar.gz and a zip on the left, the matches in cron.log inside the zip with lines of context in the middle, and the file itself on the right">
             </div>
         </div>
     </div>
@@ -109,12 +109,11 @@
     <!-- Highlights -->
     <section id="features">
         <div class="wrap">
-            <div class="section-head reveal">
-                <span class="eyebrow">Why Grepy</span>
+            <div class="section-head">
                 <h2>grep, with a window around it.</h2>
                 <p>Everything you'd do with grep, zgrep and a few pipes, in one Windows app, with a tree of what you search and a viewer for what you find.</p>
             </div>
-            <div class="grid reveal">
+            <div class="grid">
                 <div class="card">
                     <div class="icon-badge blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8"/><path d="M1 3h22v5H1zM10 12h4"/></svg></div>
                     <h3>Archives inside archives</h3>
@@ -152,37 +151,33 @@
     <!-- Showcases -->
     <section>
         <div class="wrap">
-            <div class="showcase reveal">
-                <div class="shot bare zoomable"><img src="images/tree-dark.webp" width="2000" height="1304" loading="lazy" alt="Grepy for Windows in Dark: timeout found in 4 files, with the tree filtered to log showing every log inside the folders, the tar.gz and the zip"></div>
+            <div class="showcase">
+                <div class="shot bare zoomable"><img src="images/tree-dark.webp" srcset="images/tree-dark-1200.webp 1200w, images/tree-dark.webp 2000w" sizes="(max-width: 860px) 90vw, 600px" width="2000" height="1304" loading="lazy" alt="Grepy for Windows in Dark: timeout found in 4 files, with the tree filtered to log showing every log inside the folders, the tar.gz and the zip"></div>
                 <div>
-                    <span class="tag">Archives inside archives</span>
                     <h3>As deep as they go.</h3>
                     <p>A zip with a gz inside, and a log inside that: Grepy opens each one for you and shows the whole path, like <code>backup.zip\nested\worker.log.gz\worker.log</code>.</p>
                     <p>The tree shows what's inside every archive before you search. Type in Filter file names, and only the matching files stay.</p>
                 </div>
             </div>
-            <div class="showcase flip reveal">
-                <div class="shot bare zoomable"><img src="images/options-light.webp" width="2000" height="1304" loading="lazy" alt="Grepy for Windows with Options open: Include *.log, 2 lines before and 3 after, a time from 2026-11-18 09:00 to 18:00, and two NOT filters for disk usage and payments"></div>
+            <div class="showcase flip">
+                <div class="shot bare zoomable"><img src="images/options-light.webp" srcset="images/options-light-1200.webp 1200w, images/options-light.webp 2000w" sizes="(max-width: 860px) 90vw, 600px" width="2000" height="1304" loading="lazy" alt="Grepy for Windows with Options open: Include *.log, 2 lines before and 3 after, a time from 2026-11-18 09:00 to 18:00, and two NOT filters for disk usage and payments"></div>
                 <div>
-                    <span class="tag">Options</span>
                     <h3>Narrow it down.</h3>
                     <p>Set From and To, and Grepy keeps only the lines in between, whatever time format the log uses.</p>
                     <p>Include and exclude file masks, lines of context before and after, and extra filters with AND, OR and NOT. With Options closed, the line next to it shows what's on.</p>
                 </div>
             </div>
-            <div class="showcase reveal">
-                <div class="shot bare zoomable"><img src="images/viewer-dark.webp" width="2000" height="1304" loading="lazy" alt="Grepy for Windows in Dark: WARN matches in payments.log, and the viewer on the right finding session in the file, 2 of 122"></div>
+            <div class="showcase">
+                <div class="shot bare zoomable"><img src="images/viewer-dark.webp" srcset="images/viewer-dark-1200.webp 1200w, images/viewer-dark.webp 2000w" sizes="(max-width: 860px) 90vw, 600px" width="2000" height="1304" loading="lazy" alt="Grepy for Windows in Dark: WARN matches in payments.log, and the viewer on the right finding session in the file, 2 of 122"></div>
                 <div>
-                    <span class="tag">Viewer</span>
                     <h3>See it in its file.</h3>
                     <p>Click a match, and the file opens on the right at that line, with line numbers and every match highlighted. Press <kbd>Ctrl</kbd><kbd>F</kbd> to find in it, and <kbd>F3</kbd> for the next one.</p>
                     <p>Copy a line, a path or all the matches at once, or show the file in Explorer.</p>
                 </div>
             </div>
-            <div class="showcase flip reveal">
+            <div class="showcase flip">
                 <div class="shot bare zoomable medium"><img src="images/settings-light.webp" width="1332" height="947" loading="lazy" alt="Grepy Settings: match limit 100 000, context lines 2 before and 3 after, files to exclude, and Clear History"></div>
                 <div>
-                    <span class="tag">Settings</span>
                     <h3>Start the way you like.</h3>
                     <p>Pick how many matches a search may find, and the lines of context and files to skip that Grepy starts with after you press Clear.</p>
                     <p>Grepy follows Windows: Light or Dark, and your accent color.</p>
@@ -194,12 +189,11 @@
     <!-- Free and Upgrade -->
     <section id="upgrade">
         <div class="wrap">
-            <div class="section-head reveal">
-                <span class="eyebrow">Free and Upgrade</span>
+            <div class="section-head">
                 <h2>Free to search. One purchase for the tree.</h2>
                 <p>Try every feature of Grepy Upgrade free for 14 days. Then keep everything with Grepy Upgrade, a one-time in-app purchase that is yours forever. Or go on with the free version.</p>
             </div>
-            <div class="plans reveal">
+            <div class="plans">
                 <div class="card plan">
                     <h3>Grepy</h3>
                     <p class="plan-sub">Free</p>
@@ -223,7 +217,7 @@
                     </ul>
                 </div>
             </div>
-            <div class="plans-cta reveal">
+            <div class="plans-cta">
                 <p class="cta-note">Without Grepy Upgrade, Grepy searches everything you add, with no sidebar.</p>
             </div>
         </div>
@@ -232,12 +226,11 @@
     <!-- Support -->
     <section id="support">
         <div class="wrap">
-            <div class="section-head reveal">
-                <span class="eyebrow">Support</span>
+            <div class="section-head">
                 <h2>How can we help?</h2>
                 <p>Grepy for Windows is a native app for Windows 10 and 11.</p>
             </div>
-            <div class="faq reveal">
+            <div class="faq">
                 <h3 class="faq-title">Frequently asked questions</h3>
                 <details>
                     <summary>Where do I get Grepy for Windows?</summary>
@@ -301,27 +294,16 @@
 </dialog>
 
 <script>
-// Fade sections in while scrolling (skipped with Reduce Motion), and
-// open screenshots full size on click.
+// Open screenshots full size on click.
 (function () {
-    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (!reduce && 'IntersectionObserver' in window) {
-        document.documentElement.classList.add('js-reveal');
-        var io = new IntersectionObserver(function (entries) {
-            entries.forEach(function (e) {
-                if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-            });
-        }, { rootMargin: '0px 0px -8% 0px' });
-        document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
-    }
-
     var box = document.querySelector('.lightbox');
     if (!box || typeof box.showModal !== 'function') return;
     var big = box.querySelector('img');
     document.querySelectorAll('.zoomable img').forEach(function (img) {
         img.tabIndex = 0;
         img.setAttribute('role', 'button');
-        function open() { big.src = img.currentSrc || img.src; big.alt = img.alt; box.showModal(); }
+        // The page may show a smaller copy (-1200): open the original.
+        function open() { big.src = (img.currentSrc || img.src).replace('-1200.webp', '.webp'); big.alt = img.alt; box.showModal(); }
         img.addEventListener('click', open);
         img.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
     });

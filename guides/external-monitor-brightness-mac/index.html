@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to change external monitor brightness on a Mac - Airy Audio</title>
+    <meta name="description" content="macOS shows no brightness slider for most external monitors. Why, and how to change it from the menu bar or the keyboard over DDC/CI, without the monitor's buttons.">
+    <link rel="canonical" href="https://airyaudio.com/guides/external-monitor-brightness-mac/">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0d0d0f" media="(prefers-color-scheme: dark)">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Airy Audio">
+    <meta property="og:url" content="https://airyaudio.com/guides/external-monitor-brightness-mac/">
+    <meta property="og:title" content="How to change external monitor brightness on a Mac">
+    <meta property="og:description" content="macOS shows no brightness slider for most external monitors. Why, and how to change it from the menu bar or the keyboard over DDC/CI, without the monitor's buttons.">
+    <meta property="og:image" content="https://airyaudio.com/apps/brightly-mac/images/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Article",
+            "headline": "How to change external monitor brightness on a Mac",
+            "description": "macOS shows no brightness slider for most external monitors. Why, and how to change it from the menu bar or the keyboard over DDC/CI, without the monitor's buttons.",
+            "url": "https://airyaudio.com/guides/external-monitor-brightness-mac/",
+            "datePublished": "2026-12-27",
+            "dateModified": "2026-12-27",
+            "author": {
+                "@type": "Organization",
+                "name": "Airy Audio",
+                "url": "https://airyaudio.com/"
+            },
+            "publisher": {
+                "@type": "Organization",
+                "name": "Airy Audio",
+                "url": "https://airyaudio.com/",
+                "logo": {
+                    "@type": "ImageObject",
+                    "url": "https://airyaudio.com/images/icon-512.png"
+                }
+            },
+            "image": "https://airyaudio.com/apps/brightly-mac/images/icon-512.png",
+            "mainEntityOfPage": "https://airyaudio.com/guides/external-monitor-brightness-mac/"
+        },
+        {
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "My monitor isn't in the menu. Why?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Its DDC/CI is off, or something between the Mac and the monitor blocks it: the HDMI port of some M1 Macs, most DisplayLink docks and TVs don't pass it through. Try another port or cable."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Does it work on Intel Macs?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "For the built-in screen and Apple displays, yes. Other monitors need a Mac with Apple silicon."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Does Brightly need any permissions?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "No. It asks for none and has no network access."
+                    }
+                }
+            ]
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Guides",
+                    "item": "https://airyaudio.com/guides/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "How to change external monitor brightness on a Mac",
+                    "item": "https://airyaudio.com/guides/external-monitor-brightness-mac/"
+                }
+            ]
+        }
+    ]
+}
+    </script>
+    <link rel="icon" type="image/png" sizes="64x64" href="../../images/icon-64.png">
+    <link rel="apple-touch-icon" href="../../images/icon-180.png">
+    <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="nav">
+    <div class="wrap">
+        <a class="brand" href="../../apps/"><img src="../../images/icon-64.png" alt="">Airy Audio</a>
+        <nav class="nav-links">
+            <a href="../../apps/">Apps</a>
+            <a href="../">Guides</a>
+        </nav>
+    </div>
+</header>
+
+<main class="doc guide">
+    <p class="crumbs"><a href="../">Guides</a> › Mac</p>
+    <h1>How to change external monitor brightness on a Mac</h1>
+    <p class="date">Updated December 2026</p>
+
+    <div class="card answer">
+        <p><strong>Short answer:</strong> macOS changes the brightness of its own screen and Apple displays, but shows no slider for most other monitors. Many of them can still take the brightness from the Mac over DDC/CI: switch DDC/CI on in the monitor's own menu, then use a menu bar app such as Brightly, which is free.</p>
+    </div>
+
+    <h2>Why the slider is missing</h2>
+    <p>The slider in System Settings &gt; Displays is for the built-in screen, Apple displays such as the Studio Display, and a few others such as LG UltraFine. On macOS 15 or later it also appears for a monitor with High Dynamic Range switched on. For the rest, macOS leaves the brightness to the monitor's own buttons.</p>
+    <h2>Step 1: switch on DDC/CI</h2>
+    <p>DDC/CI is a standard way for a computer to send settings to a monitor through the display cable. Open the monitor's menu with its own buttons, look for DDC/CI, often under System, Setup or Others, and set it to On.</p>
+    <h2>Step 2: change the brightness from the Mac</h2>
+    <ol class="steps">
+        <li>Download Brightly, move it to the Applications folder and open it. A sun appears in the menu bar.</li>
+        <li>Click the sun for a slider for every display.</li>
+        <li>Or point at the sun and scroll: that changes the main display.</li>
+    </ol>
+    <div class="guide-shot zoomable"><img src="../../apps/brightly-mac/images/menu.webp" width="2000" height="1250" loading="lazy" alt="The Brightly menu under its menu bar icon: a slider for the Built-in Display, the Studio Display and an external monitor, each with its level in percent"></div>
+    <h2>Use the keyboard</h2>
+    <p>Hold <kbd>⌃</kbd> with your keyboard's brightness keys to change the external monitors. With only external monitors on, as with a MacBook's lid closed, the keys work without <kbd>⌃</kbd>. You can also right-click the sun and pick a shortcut, such as <kbd>⌃⌥↑</kbd> and <kbd>⌃⌥↓</kbd>.</p>
+
+    <div class="card app-cta">
+        <img src="../../apps/brightly-mac/images/icon-512.png" srcset="../../apps/brightly-mac/images/icon-256.png 256w, ../../apps/brightly-mac/images/icon-512.png 512w" sizes="64px" width="64" height="64" alt="">
+        <div>
+            <h3>Brightly for Mac</h3>
+            <p>Every display, one slider each. A free menu bar app for macOS 13 and later.</p>
+            <div class="cta-row">
+                <a class="btn btn-primary" href="../../apps/brightly-mac/download/Brightly.zip" download>Download Brightly</a>
+                <a class="btn" href="../../apps/brightly-mac/">Learn more about Brightly</a>
+            </div>
+        </div>
+    </div>
+
+    <h2>Frequently asked questions</h2>
+    <div class="faq">
+        <details>
+            <summary>My monitor isn't in the menu. Why?</summary>
+            <p>Its DDC/CI is off, or something between the Mac and the monitor blocks it: the HDMI port of some M1 Macs, most DisplayLink docks and TVs don't pass it through. Try another port or cable.</p>
+        </details>
+        <details>
+            <summary>Does it work on Intel Macs?</summary>
+            <p>For the built-in screen and Apple displays, yes. Other monitors need a Mac with Apple silicon.</p>
+        </details>
+        <details>
+            <summary>Does Brightly need any permissions?</summary>
+            <p>No. It asks for none and has no network access.</p>
+        </details>
+    </div>
+
+    <p class="more-guides"><a href="../">More guides →</a></p>
+</main>
+
+<footer>
+    <div class="wrap">
+        <span>© 2026 Airy Audio</span>
+        <nav>
+            <a href="../">Guides</a>
+            <a href="../../apps/">Apps</a>
+            <a href="mailto:support@airyaudio.com">Contact</a>
+        </nav>
+    </div>
+</footer>
+
+<dialog class="lightbox" aria-label="Screenshot">
+    <img alt="">
+</dialog>
+
+<script>
+// Open screenshots full size on click.
+(function () {
+    var box = document.querySelector('.lightbox');
+    if (!box || typeof box.showModal !== 'function') return;
+    var big = box.querySelector('img');
+    document.querySelectorAll('.zoomable img').forEach(function (img) {
+        img.tabIndex = 0;
+        img.setAttribute('role', 'button');
+        // The page may show a smaller copy (-1200): open the original.
+        function open() { big.src = (img.currentSrc || img.src).replace('-1200.webp', '.webp'); big.alt = img.alt; box.showModal(); }
+        img.addEventListener('click', open);
+        img.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
+    });
+    box.addEventListener('click', function () { box.close(); });
+})();
+</script>
+
+</body>
+</html>

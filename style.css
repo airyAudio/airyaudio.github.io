@@ -896,6 +896,8 @@ code {
     border: 0; transform: none; background: var(--blue-soft); color: var(--title-2);
     font-size: 0.85em; font-weight: 600; display: grid; place-items: center;
 }
+.guide pre { margin: 16px 0; padding: 14px 18px; overflow-x: auto; border: 1px solid var(--border); border-radius: 12px; }
+.guide pre code { padding: 0; border: 0; background: none; white-space: pre; overflow-wrap: normal; }
 .guide-shot { margin: 24px 0; }
 .guide-shot img { display: block; width: 100%; height: auto; border-radius: 12px; }
 .guide-shot.narrow { max-width: 340px; margin-left: auto; margin-right: auto; }

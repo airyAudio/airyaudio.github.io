@@ -96,7 +96,7 @@
     </url>
     <url>
         <loc>https://airyaudio.com/guides/</loc>
-        <lastmod>2026-11-27</lastmod>
+        <lastmod>2026-12-27</lastmod>
     </url>
     <url>
         <loc>https://airyaudio.com/guides/play-flac-on-mac/</loc>
@@ -202,5 +202,33 @@
         <image:image><image:loc>https://airyaudio.com/apps/mixy-windows/images/turntable.webp</image:loc></image:image>
         <image:image><image:loc>https://airyaudio.com/apps/mixy-windows/images/turntable-light.webp</image:loc></image:image>
         <image:image><image:loc>https://airyaudio.com/apps/mixy-windows/images/classic.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://airyaudio.com/guides/external-monitor-brightness-mac/</loc>
+        <lastmod>2026-12-27</lastmod>
+    </url>
+    <url>
+        <loc>https://airyaudio.com/guides/turn-off-mouse-acceleration-mac/</loc>
+        <lastmod>2026-12-27</lastmod>
+    </url>
+    <url>
+        <loc>https://airyaudio.com/guides/dj-headphone-cue-mac/</loc>
+        <lastmod>2026-12-27</lastmod>
+    </url>
+    <url>
+        <loc>https://airyaudio.com/guides/record-dj-mix-mac/</loc>
+        <lastmod>2026-12-27</lastmod>
+    </url>
+    <url>
+        <loc>https://airyaudio.com/guides/preview-markdown-mac/</loc>
+        <lastmod>2026-12-27</lastmod>
+    </url>
+    <url>
+        <loc>https://airyaudio.com/guides/search-inside-zip-files-windows/</loc>
+        <lastmod>2026-12-27</lastmod>
+    </url>
+    <url>
+        <loc>https://airyaudio.com/guides/search-inside-zip-files-mac/</loc>
+        <lastmod>2026-12-27</lastmod>
     </url>
 </urlset>

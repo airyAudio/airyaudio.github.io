@@ -185,7 +185,8 @@
     document.querySelectorAll('.zoomable img').forEach(function (img) {
         img.tabIndex = 0;
         img.setAttribute('role', 'button');
-        function open() { big.src = img.currentSrc || img.src; big.alt = img.alt; box.showModal(); }
+        // The page may show a smaller copy (-1200): open the original.
+        function open() { big.src = (img.currentSrc || img.src).replace('-1200.webp', '.webp'); big.alt = img.alt; box.showModal(); }
         img.addEventListener('click', open);
         img.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
     });

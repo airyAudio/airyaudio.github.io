@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to search for text inside zip files on Windows - Airy Audio</title>
+    <meta name="description" content="Find a line of text inside a zip, tar.gz or other archive on Windows without unpacking it: one command for a single archive, or Grepy for many, even nested ones.">
+    <link rel="canonical" href="https://airyaudio.com/guides/search-inside-zip-files-windows/">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0d0d0f" media="(prefers-color-scheme: dark)">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Airy Audio">
+    <meta property="og:url" content="https://airyaudio.com/guides/search-inside-zip-files-windows/">
+    <meta property="og:title" content="How to search for text inside zip files on Windows">
+    <meta property="og:description" content="Find a line of text inside a zip, tar.gz or other archive on Windows without unpacking it: one command for a single archive, or Grepy for many, even nested ones.">
+    <meta property="og:image" content="https://airyaudio.com/apps/grepy-windows/images/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Article",
+            "headline": "How to search for text inside zip files on Windows",
+            "description": "Find a line of text inside a zip, tar.gz or other archive on Windows without unpacking it: one command for a single archive, or Grepy for many, even nested ones.",
+            "url": "https://airyaudio.com/guides/search-inside-zip-files-windows/",
+            "datePublished": "2026-12-27",
+            "dateModified": "2026-12-27",
+            "author": {
+                "@type": "Organization",
+                "name": "Airy Audio",
+                "url": "https://airyaudio.com/"
+            },
+            "publisher": {
+                "@type": "Organization",
+                "name": "Airy Audio",
+                "url": "https://airyaudio.com/",
+                "logo": {
+                    "@type": "ImageObject",
+                    "url": "https://airyaudio.com/images/icon-512.png"
+                }
+            },
+            "image": "https://airyaudio.com/apps/grepy-windows/images/icon-512.png",
+            "mainEntityOfPage": "https://airyaudio.com/guides/search-inside-zip-files-windows/"
+        },
+        {
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "Which archives does Grepy open?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "zip, 7z, rar, tar, tgz, gz, bz2, xz, zstd, cab, iso, jar and more, one inside another, up to 10 levels deep."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Does it change the archives?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "No. It only reads them. What it unpacks goes to its own temporary folder and is deleted when you close Grepy."
+                    }
+                }
+            ]
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Guides",
+                    "item": "https://airyaudio.com/guides/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "How to search for text inside zip files on Windows",
+                    "item": "https://airyaudio.com/guides/search-inside-zip-files-windows/"
+                }
+            ]
+        }
+    ]
+}
+    </script>
+    <link rel="icon" type="image/png" sizes="64x64" href="../../images/icon-64.png">
+    <link rel="apple-touch-icon" href="../../images/icon-180.png">
+    <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="nav">
+    <div class="wrap">
+        <a class="brand" href="../../apps/"><img src="../../images/icon-64.png" alt="">Airy Audio</a>
+        <nav class="nav-links">
+            <a href="../../apps/">Apps</a>
+            <a href="../">Guides</a>
+        </nav>
+    </div>
+</header>
+
+<main class="doc guide">
+    <p class="crumbs"><a href="../">Guides</a> › Windows</p>
+    <h1>How to search for text inside zip files on Windows</h1>
+    <p class="date">Updated December 2026</p>
+
+    <div class="card answer">
+        <p><strong>Short answer:</strong> File Explorer's search doesn't reliably find text inside archives. For one zip, run tar with findstr in Terminal. For many archives, or archives inside archives, use a search app such as Grepy, which opens them for you. Searching is free.</p>
+    </div>
+
+    <h2>One archive: a command</h2>
+    <p>Windows 10 and 11 come with <code>tar</code>, which reads zip files too. Open Terminal in the folder with the archive and run:</p>
+    <pre><code>tar -xOf logs.zip | findstr /i "error"</code></pre>
+    <p><code>-xOf</code> has a capital letter O: it sends the files to the search instead of the disk. <code>/i</code> ignores upper and lower case. You get the matching lines, but not which file they come from, and archives inside the zip aren't opened.</p>
+    <h2>Many archives: Grepy</h2>
+    <ol class="steps">
+        <li>Get Grepy from the Microsoft Store and open it.</li>
+        <li>Drop a folder, a zip or several onto the window.</li>
+        <li>Type the text or a regular expression and press <kbd>Enter</kbd>.</li>
+    </ol>
+    <p>Each match shows its file, line number and full path through every archive, like <code>backup.zip\nested\worker.log.gz\worker.log</code>. Click one to see it in its file.</p>
+    <div class="guide-shot zoomable"><img src="../../apps/grepy-windows/images/tree-dark.webp" srcset="../../apps/grepy-windows/images/tree-dark-1200.webp 1200w, ../../apps/grepy-windows/images/tree-dark.webp 2000w" sizes="(max-width: 760px) 90vw, 720px" width="2000" height="1304" loading="lazy" alt="Grepy for Windows in Dark: timeout found in 4 files, with the tree filtered to log showing every log inside the folders, the tar.gz and the zip"></div>
+    <p>For logs, set From and To to keep only the lines from the minutes that matter.</p>
+
+    <div class="card app-cta">
+        <img src="../../apps/grepy-windows/images/icon-512.png" srcset="../../apps/grepy-windows/images/icon-256.png 256w, ../../apps/grepy-windows/images/icon-512.png 512w" sizes="64px" width="64" height="64" alt="">
+        <div>
+            <h3>Grepy for Windows</h3>
+            <p>Search in logs, folders and nested archives. Windows 10 and 11.</p>
+            <div class="cta-row">
+                <a class="btn btn-primary" href="https://apps.microsoft.com/detail/9NRD1QWZ34CP">Get it from Microsoft</a>
+                <a class="btn" href="../../apps/grepy-windows/">Learn more about Grepy</a>
+            </div>
+        </div>
+    </div>
+
+    <h2>Frequently asked questions</h2>
+    <div class="faq">
+        <details>
+            <summary>Which archives does Grepy open?</summary>
+            <p>zip, 7z, rar, tar, tgz, gz, bz2, xz, zstd, cab, iso, jar and more, one inside another, up to 10 levels deep.</p>
+        </details>
+        <details>
+            <summary>Does it change the archives?</summary>
+            <p>No. It only reads them. What it unpacks goes to its own temporary folder and is deleted when you close Grepy.</p>
+        </details>
+    </div>
+
+    <p class="more-guides"><a href="../">More guides →</a></p>
+</main>
+
+<footer>
+    <div class="wrap">
+        <span>© 2026 Airy Audio</span>
+        <nav>
+            <a href="../">Guides</a>
+            <a href="../../apps/">Apps</a>
+            <a href="mailto:support@airyaudio.com">Contact</a>
+        </nav>
+    </div>
+</footer>
+
+<dialog class="lightbox" aria-label="Screenshot">
+    <img alt="">
+</dialog>
+
+<script>
+// Open screenshots full size on click.
+(function () {
+    var box = document.querySelector('.lightbox');
+    if (!box || typeof box.showModal !== 'function') return;
+    var big = box.querySelector('img');
+    document.querySelectorAll('.zoomable img').forEach(function (img) {
+        img.tabIndex = 0;
+        img.setAttribute('role', 'button');
+        // The page may show a smaller copy (-1200): open the original.
+        function open() { big.src = (img.currentSrc || img.src).replace('-1200.webp', '.webp'); big.alt = img.alt; box.showModal(); }
+        img.addEventListener('click', open);
+        img.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
+    });
+    box.addEventListener('click', function () { box.close(); });
+})();
+</script>
+
+</body>
+</html>

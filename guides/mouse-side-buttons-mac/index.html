@@ -27,7 +27,7 @@
             "description": "The side buttons of a mouse do nothing in Safari or the Finder on a Mac. How to make them go Back and Forward, without changing the apps that already understand them.",
             "url": "https://airyaudio.com/guides/mouse-side-buttons-mac/",
             "datePublished": "2026-11-27",
-            "dateModified": "2026-11-27",
+            "dateModified": "2026-12-27",
             "author": {
                 "@type": "Organization",
                 "name": "Airy Audio",
@@ -105,7 +105,7 @@
 <main class="doc guide">
     <p class="crumbs"><a href="../">Guides</a> › Mac</p>
     <h1>How to use mouse back and forward buttons on a Mac</h1>
-    <p class="date">Updated November 2026</p>
+    <p class="date">Updated December 2026</p>
 
     <div class="card answer">
         <p><strong>Short answer:</strong> macOS doesn't turn a mouse's side buttons into Back and Forward, so in Safari and the Finder they do nothing. Chrome, Firefox and other apps that handle the buttons themselves work already. For the rest, use an app such as Conventional Mouse, which turns the buttons into each app's own Back and Forward shortcut.</p>
@@ -119,7 +119,8 @@
         <li>Open it and allow Accessibility in System Settings &gt; Privacy &amp; Security.</li>
         <li>Make sure <strong>Buttons</strong> is on in its menu bar menu.</li>
     </ol>
-    <p>The side buttons now go Back and Forward in Safari, the Finder, the App Store, System Settings, Help, Music, TV and Xcode. Chrome, Edge, Firefox, Brave, Arc, VS Code and JetBrains IDEs get the clicks unchanged, as before.</p>
+    <p>The side buttons now go Back and Forward in Safari, the Finder, the App Store, System Settings, Help, Music, TV and Xcode. Chrome, Edge, Firefox, Brave, Arc, Opera, Vivaldi, VS Code, Cursor and JetBrains IDEs get the clicks unchanged, as before.</p>
+    <p>On keyboard layouts with no <kbd>[</kbd> and <kbd>]</kbd> keys, such as German, French, Spanish, Italian or Swedish, only Xcode and the apps that know the buttons themselves work.</p>
 
     <div class="card app-cta">
         <img src="../../apps/conventional-mouse/images/icon-512.png" srcset="../../apps/conventional-mouse/images/icon-256.png 256w, ../../apps/conventional-mouse/images/icon-512.png 512w" sizes="64px" width="64" height="64" alt="">
@@ -172,7 +173,8 @@
     document.querySelectorAll('.zoomable img').forEach(function (img) {
         img.tabIndex = 0;
         img.setAttribute('role', 'button');
-        function open() { big.src = img.currentSrc || img.src; big.alt = img.alt; box.showModal(); }
+        // The page may show a smaller copy (-1200): open the original.
+        function open() { big.src = (img.currentSrc || img.src).replace('-1200.webp', '.webp'); big.alt = img.alt; box.showModal(); }
         img.addEventListener('click', open);
         img.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
     });

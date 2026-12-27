@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to search for text inside zip and gz files on a Mac - Airy Audio</title>
+    <meta name="description" content="Find a line of text inside zip, gz and tar.gz archives on a Mac without unpacking them, with the zipgrep, zgrep and tar commands in Terminal.">
+    <link rel="canonical" href="https://airyaudio.com/guides/search-inside-zip-files-mac/">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0d0d0f" media="(prefers-color-scheme: dark)">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Airy Audio">
+    <meta property="og:url" content="https://airyaudio.com/guides/search-inside-zip-files-mac/">
+    <meta property="og:title" content="How to search for text inside zip and gz files on a Mac">
+    <meta property="og:description" content="Find a line of text inside zip, gz and tar.gz archives on a Mac without unpacking them, with the zipgrep, zgrep and tar commands in Terminal.">
+    <meta property="og:image" content="https://airyaudio.com/apps/grepy/images/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Article",
+            "headline": "How to search for text inside zip and gz files on a Mac",
+            "description": "Find a line of text inside zip, gz and tar.gz archives on a Mac without unpacking them, with the zipgrep, zgrep and tar commands in Terminal.",
+            "url": "https://airyaudio.com/guides/search-inside-zip-files-mac/",
+            "datePublished": "2026-12-27",
+            "dateModified": "2026-12-27",
+            "author": {
+                "@type": "Organization",
+                "name": "Airy Audio",
+                "url": "https://airyaudio.com/"
+            },
+            "publisher": {
+                "@type": "Organization",
+                "name": "Airy Audio",
+                "url": "https://airyaudio.com/",
+                "logo": {
+                    "@type": "ImageObject",
+                    "url": "https://airyaudio.com/images/icon-512.png"
+                }
+            },
+            "image": "https://airyaudio.com/apps/grepy/images/icon-512.png",
+            "mainEntityOfPage": "https://airyaudio.com/guides/search-inside-zip-files-mac/"
+        },
+        {
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "Why doesn't Spotlight find it?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Spotlight isn't made for this: it finds an archive by its name, not a line of text in a log inside it."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How do I open Terminal in a folder?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Type cd and a space in Terminal, drag the folder from the Finder onto the window and press Return."
+                    }
+                }
+            ]
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Guides",
+                    "item": "https://airyaudio.com/guides/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "How to search for text inside zip and gz files on a Mac",
+                    "item": "https://airyaudio.com/guides/search-inside-zip-files-mac/"
+                }
+            ]
+        }
+    ]
+}
+    </script>
+    <link rel="icon" type="image/png" sizes="64x64" href="../../images/icon-64.png">
+    <link rel="apple-touch-icon" href="../../images/icon-180.png">
+    <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="nav">
+    <div class="wrap">
+        <a class="brand" href="../../apps/"><img src="../../images/icon-64.png" alt="">Airy Audio</a>
+        <nav class="nav-links">
+            <a href="../../apps/">Apps</a>
+            <a href="../">Guides</a>
+        </nav>
+    </div>
+</header>
+
+<main class="doc guide">
+    <p class="crumbs"><a href="../">Guides</a> › Mac</p>
+    <h1>How to search for text inside zip and gz files on a Mac</h1>
+    <p class="date">Updated December 2026</p>
+
+    <div class="card answer">
+        <p><strong>Short answer:</strong> Your Mac already has the tools. In Terminal, use zipgrep for a zip, zgrep for a gz file, and tar with grep for a tar.gz. They search the archive without unpacking it to the disk.</p>
+    </div>
+
+    <h2>A zip file</h2>
+    <pre><code>zipgrep -i "error" logs.zip</code></pre>
+    <p>Each match starts with the name of the file it was found in. <code>-i</code> ignores upper and lower case.</p>
+    <h2>A gz file</h2>
+    <pre><code>zgrep -i "error" server.log.gz</code></pre>
+    <p>Several work at once: <code>zgrep -i "error" *.gz</code>.</p>
+    <h2>A tar.gz or tgz file</h2>
+    <pre><code>tar -xOf logs.tar.gz | grep -i "error"</code></pre>
+    <p><code>-xOf</code> has a capital letter O: it sends the files to the search instead of the disk. You see the matching lines, but not which file they come from.</p>
+    <h2>Archives inside archives</h2>
+    <p>These commands don't look into an archive inside another one: you have to unpack the outer one first. Grepy will do that for you, up to 10 levels deep, and show every match with its file, line number and time. It is coming soon to the Mac App Store.</p>
+    <div class="guide-shot zoomable"><img src="../../apps/grepy/images/nested-dark.webp" srcset="../../apps/grepy/images/nested-dark-1200.webp 1200w, ../../apps/grepy/images/nested-dark.webp 2000w" sizes="(max-width: 760px) 90vw, 720px" width="2000" height="1308" loading="lazy" alt="Grepy in Dark: the search queue is full finds 13 matches in worker.log inside worker.log.gz inside a zip, with the file tree filtered to worker"></div>
+
+    <div class="card app-cta">
+        <img src="../../apps/grepy/images/icon-512.png" srcset="../../apps/grepy/images/icon-256.png 256w, ../../apps/grepy/images/icon-512.png 512w" sizes="64px" width="64" height="64" alt="">
+        <div>
+            <h3>Grepy for Mac</h3>
+            <p>Search in logs, folders and nested archives. Coming soon, for macOS 14 or later.</p>
+            <div class="cta-row">
+                <a class="btn btn-primary" href="mailto:support@airyaudio.com?subject=Grepy">Tell Me When It's Out</a>
+                <a class="btn" href="../../apps/grepy/">Learn more about Grepy</a>
+            </div>
+        </div>
+    </div>
+
+    <h2>Frequently asked questions</h2>
+    <div class="faq">
+        <details>
+            <summary>Why doesn't Spotlight find it?</summary>
+            <p>Spotlight isn't made for this: it finds an archive by its name, not a line of text in a log inside it.</p>
+        </details>
+        <details>
+            <summary>How do I open Terminal in a folder?</summary>
+            <p>Type <code>cd</code> and a space in Terminal, drag the folder from the Finder onto the window and press <kbd>Return</kbd>.</p>
+        </details>
+    </div>
+
+    <p class="more-guides"><a href="../">More guides →</a></p>
+</main>
+
+<footer>
+    <div class="wrap">
+        <span>© 2026 Airy Audio</span>
+        <nav>
+            <a href="../">Guides</a>
+            <a href="../../apps/">Apps</a>
+            <a href="mailto:support@airyaudio.com">Contact</a>
+        </nav>
+    </div>
+</footer>
+
+<dialog class="lightbox" aria-label="Screenshot">
+    <img alt="">
+</dialog>
+
+<script>
+// Open screenshots full size on click.
+(function () {
+    var box = document.querySelector('.lightbox');
+    if (!box || typeof box.showModal !== 'function') return;
+    var big = box.querySelector('img');
+    document.querySelectorAll('.zoomable img').forEach(function (img) {
+        img.tabIndex = 0;
+        img.setAttribute('role', 'button');
+        // The page may show a smaller copy (-1200): open the original.
+        function open() { big.src = (img.currentSrc || img.src).replace('-1200.webp', '.webp'); big.alt = img.alt; box.showModal(); }
+        img.addEventListener('click', open);
+        img.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
+    });
+    box.addEventListener('click', function () { box.close(); });
+})();
+</script>
+
+</body>
+</html>

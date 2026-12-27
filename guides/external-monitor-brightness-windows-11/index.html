@@ -27,7 +27,7 @@
             "description": "The brightness slider in Windows 11 often does nothing for an external monitor. How to change it without the monitor's buttons, over DDC/CI, from the taskbar.",
             "url": "https://airyaudio.com/guides/external-monitor-brightness-windows-11/",
             "datePublished": "2026-11-27",
-            "dateModified": "2026-11-27",
+            "dateModified": "2026-12-27",
             "author": {
                 "@type": "Organization",
                 "name": "Airy Audio",
@@ -62,6 +62,14 @@
                     "acceptedAnswer": {
                         "@type": "Answer",
                         "text": "No. It is the same setting the monitor's own buttons change."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Why is the slider gray when HDR is on?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Monitors usually lock their own brightness in HDR, and on some a brightness change makes the screen blink. Brightly leaves the monitor alone until you turn HDR off. Meanwhile, use SDR content brightness in Settings > System > Display > HDR."
                     }
                 }
             ]
@@ -105,7 +113,7 @@
 <main class="doc guide">
     <p class="crumbs"><a href="../">Guides</a> › Windows</p>
     <h1>How to change external monitor brightness on Windows 11</h1>
-    <p class="date">Updated November 2026</p>
+    <p class="date">Updated December 2026</p>
 
     <div class="card answer">
         <p><strong>Short answer:</strong> Windows 11's brightness slider is made for a laptop's built-in screen, so it often does nothing for an external monitor. Most monitors can still take brightness from the PC over DDC/CI: switch DDC/CI on in the monitor's own menu, then use an app such as Brightly to change it from the taskbar.</p>
@@ -122,7 +130,7 @@
         <li>Tick the displays the wheel and the keys should change, one or all of them together.</li>
     </ol>
     <div class="guide-shot zoomable"><img src="../../apps/brightly/images/tooltip.webp" width="1366" height="768" loading="lazy" alt="The Brightly tray icon next to the clock with a tooltip showing the display's brightness"></div>
-    <p>Each screen shows its own level while it changes. A monitor that is slow to wake up appears by itself within about 15 seconds.</p>
+    <p>The tooltip shows the level of each ticked display. A monitor that is slow to wake up appears by itself within about 15 seconds.</p>
 
     <div class="card app-cta">
         <img src="../../apps/brightly/images/icon-512.png" srcset="../../apps/brightly/images/icon-256.png 256w, ../../apps/brightly/images/icon-512.png 512w" sizes="64px" width="64" height="64" alt="">
@@ -145,6 +153,10 @@
         <details>
             <summary>Does changing brightness this way wear out the monitor?</summary>
             <p>No. It is the same setting the monitor's own buttons change.</p>
+        </details>
+        <details>
+            <summary>Why is the slider gray when HDR is on?</summary>
+            <p>Monitors usually lock their own brightness in HDR, and on some a brightness change makes the screen blink. Brightly leaves the monitor alone until you turn HDR off. Meanwhile, use <strong>SDR content brightness</strong> in <strong>Settings &gt; System &gt; Display &gt; HDR</strong>.</p>
         </details>
     </div>
 

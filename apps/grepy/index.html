@@ -272,8 +272,13 @@
     </div>
 </footer>
 
+<dialog class="lightbox" aria-label="Screenshot">
+    <img alt="">
+</dialog>
+
 <script>
-// Fade sections in while scrolling (skipped with Reduce Motion).
+// Fade sections in while scrolling (skipped with Reduce Motion), and
+// open screenshots full size on click.
 (function () {
     var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (!reduce && 'IntersectionObserver' in window) {
@@ -285,8 +290,19 @@
         }, { rootMargin: '0px 0px -8% 0px' });
         document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
     }
+
+    var box = document.querySelector('.lightbox');
+    if (!box || typeof box.showModal !== 'function') return;
+    var big = box.querySelector('img');
+    document.querySelectorAll('.zoomable img').forEach(function (img) {
+        img.tabIndex = 0;
+        img.setAttribute('role', 'button');
+        function open() { big.src = img.currentSrc || img.src; big.alt = img.alt; box.showModal(); }
+        img.addEventListener('click', open);
+        img.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
+    });
+    box.addEventListener('click', function () { box.close(); });
 })();
 </script>
-
 </body>
 </html>

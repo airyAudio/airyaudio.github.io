@@ -646,6 +646,10 @@ a.app-card:hover { text-decoration: none; transform: translateY(-3px); box-shado
 .app-foot { margin-top: 6px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
 .app-foot .store-badge img { height: 40px; }
 .app-more { color: var(--link); font-weight: 600; }
+.app-links { justify-content: flex-start; }
+.app-links .btn { min-width: 116px; justify-content: center; }
+.app-links .btn:hover { border-color: var(--text-3); }
+.app-links small { color: var(--text-3); font-weight: 400; }
 
 /* "More apps": a quiet dashed strip, not an empty box. */
 .app-next {

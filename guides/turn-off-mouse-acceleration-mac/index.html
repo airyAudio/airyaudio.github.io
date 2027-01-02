@@ -27,7 +27,7 @@
             "description": "Turn off pointer acceleration for a mouse in macOS System Settings, or give the pointer the same speed and acceleration curve as on Windows.",
             "url": "https://airyaudio.com/guides/turn-off-mouse-acceleration-mac/",
             "datePublished": "2026-12-27",
-            "dateModified": "2026-12-27",
+            "dateModified": "2027-01-02",
             "author": {
                 "@type": "Organization",
                 "name": "Airy Audio",
@@ -53,7 +53,7 @@
                     "name": "How close is it to Windows?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "The curve was checked against measurements on a Windows 11 PC at 1000 and 8000 reports a second, and is within 3 % of both."
+                        "text": "Windows' own formula was checked against measurements on a Windows 11 PC at 1000 and 8000 reports a second. Conventional Mouse follows that formula within 1 % for slow movements and 7 % at most."
                     }
                 },
                 {
@@ -113,7 +113,7 @@
 <main class="doc guide">
     <p class="crumbs"><a href="../">Guides</a> › Mac</p>
     <h1>How to turn off mouse acceleration on a Mac</h1>
-    <p class="date">Updated December 2026</p>
+    <p class="date">Updated January 2027</p>
 
     <div class="card answer">
         <p><strong>Short answer:</strong> On macOS 14 or later, open System Settings &gt; Mouse, click Advanced and turn off Pointer acceleration. If you want the pointer to move like on Windows instead, use an app such as Conventional Mouse, which is free.</p>
@@ -131,7 +131,7 @@
     <h2>Get the Windows pointer with Conventional Mouse</h2>
     <ol class="steps">
         <li>Download Conventional Mouse, move it to the Applications folder and open it.</li>
-        <li>Allow Accessibility and Input Monitoring in System Settings &gt; Privacy &amp; Security. Input Monitoring is the one for the pointer.</li>
+        <li>Allow Accessibility (on macOS 27: System &amp; App Protection Override) and Input Monitoring in System Settings &gt; Privacy &amp; Security. Input Monitoring is the one for the pointer.</li>
         <li>Leave <strong>Motion</strong> on. With <strong>Precision</strong> on you get Windows' "Enhance pointer precision" curve; turn it off for a constant speed.</li>
         <li>Set the speed with the Tracking speed slider. Its middle is Windows' default.</li>
     </ol>
@@ -153,7 +153,7 @@
     <div class="faq">
         <details>
             <summary>How close is it to Windows?</summary>
-            <p>The curve was checked against measurements on a Windows 11 PC at 1000 and 8000 reports a second, and is within 3 % of both.</p>
+            <p>Windows' own formula was checked against measurements on a Windows 11 PC at 1000 and 8000 reports a second. Conventional Mouse follows that formula within 1 % for slow movements and 7 % at most.</p>
         </details>
         <details>
             <summary>Do I still need macOS's own switch?</summary>
